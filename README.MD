@@ -302,6 +302,7 @@ Meta-collections — curated guides and link hubs that point to many other footb
 ## 🌎 Website Sources
 
 ### Websites with data sources / collections, historical data
+- **[FameMetric football follower comparison](https://famemetric.com/en/charts/ig/football-players#football-platform-comparison)** - Observed Instagram and X follower counts for seven matched footballers, with observation dates, original account links, and a [downloadable CSV](https://famemetric.com/data/research/football-instagram-x.csv).
 - **FBref**
     - <https://fbref.com/en/matches/1888-12-22>
     - <https://fbref.com/en/comps/Big5/Big-5-European-Leagues-Stats>
