@@ -374,6 +374,9 @@ Meta-collections — curated guides and link hubs that point to many other footb
 - **Namra10**
     - <https://www.namra10.com/>
     - Multilingual football match service: fixtures, results, lineups, standings, head-to-head records, and reference pages for teams, players, stadiums, referees, and competitions.
+- **Kickoff List (KickoffList.com)**
+    - <https://kickofflist.com/womens-world-cup-2027/>
+    - Independent fan guide for the Women's World Cup 2027 in Brazil: full 64-match schedule (24 June - 25 July 2027), final-draw group tables, key dates and ticket info, plus a downloadable ICS calendar of all 64 matches.
 
 ---
 
