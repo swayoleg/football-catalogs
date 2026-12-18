@@ -190,6 +190,7 @@ Also offers a ***paid*** REST/JSON **API** and an **MCP server** for AI agents (
 - **[martj42/international_results](https://github.com/martj42/international_results)** 
   - This dataset includes 47,917 results of international football matches starting from the very first official match in 1872 up to 2024
   - [https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017](https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017)
+- **[Football & Basketball Results (Jingbifen)](https://github.com/marksixdata/football-basketball-results)** - Daily-updated CSV results for 50 football competitions and 4 basketball leagues, with English/Chinese team names and half-time scores. CC BY 4.0.
 
 ---
 
