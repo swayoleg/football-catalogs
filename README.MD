@@ -250,6 +250,8 @@ Meta-collections — curated guides and link hubs that point to many other footb
   - **[openfootball/quick-starter](https://github.com/openfootball/quick-starter)**  
     Soft to convert [openfootball](https://github.com/openfootball) data to db.  It is a command line tool that lets you read datasets (e.g. leagues, clubs, match schedules, etc.) in plain text into your SQL database of choice
   - **[openfootball/league-starter](https://github.com/openfootball/league-starter)** - Create your own datasets in plain text for your own league(s) from scratch and read it all into your SQL
+  - **[Footalytics](https://footalytics.farvor.com/)**
+  Chat with AI about any football match: probabilities locked before kickoff and graded in public.
 
 ---
 
