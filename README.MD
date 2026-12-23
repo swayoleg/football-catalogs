@@ -261,6 +261,7 @@ Meta-collections — curated guides and link hubs that point to many other footb
 - [sportsopendata.net](https://sportsopendata.net/)  
 - [API-Football](https://www.api-football.com/)  
 - [ScoreBat Video API](https://www.scorebat.com/video-api/)
+- [OpuAs](https://opuas.kaimoweb.cloud/football-data-api) - Live win probability, shot-level xG, pass networks and event timelines for 10 competitions. Free tier: 1,000 requests/day.
 
 ---
 
