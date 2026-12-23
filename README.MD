@@ -372,6 +372,10 @@ Meta-collections — curated guides and link hubs that point to many other footb
 - **Goal.com**
     - <https://www.goal.com/en>
 
+- **Football Match Centre**
+    - <https://football.burts.ai/matches>
+    - Browse fixtures by UTC date and follow links to individual scores, events and match statistics in eight languages.
+
 - **Namra10**
     - <https://www.namra10.com/>
     - Multilingual football match service: fixtures, results, lineups, standings, head-to-head records, and reference pages for teams, players, stadiums, referees, and competitions.
