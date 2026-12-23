@@ -261,7 +261,7 @@ Meta-collections — curated guides and link hubs that point to many other footb
 - [sportsopendata.net](https://sportsopendata.net/)  
 - [API-Football](https://www.api-football.com/)  
 - [ScoreBat Video API](https://www.scorebat.com/video-api/)
-- [OpuAs](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_football_catalogs) - Live win probability curve, shot-level xG/xGOT, pass networks and full event timelines (~1,700 events/match) for 10 live competitions + K League closing-phase data; Free 1,000/day no card, REST + MCP + Python SDK, one-time historical buyout. Narrower league coverage than API-Football/Sportmonks.
+- [OpuAs](https://opuas.kaimoweb.cloud/football-data-api) - Live win probability, shot-level xG, pass networks and event timelines for 10 competitions. Free tier: 1,000 requests/day.
 
 ---
 
