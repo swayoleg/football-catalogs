@@ -440,6 +440,10 @@ Meta-collections — curated guides and link hubs that point to many other footb
 - **worldclubratings**
     - <http://worldclubratings.com/>
 
+- **The Rivalry**
+    - <https://messivsronaldo17.com/seasons>
+    - Calendar-year goals, assists and appearances for Lionel Messi and Cristiano Ronaldo, with separate club and national team filters.
+
 ---
 
 ## ⚽ League-Specific Sites
