@@ -192,6 +192,8 @@ Also offers a ***paid*** REST/JSON **API** and an **MCP server** for AI agents (
   - [https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017](https://www.kaggle.com/datasets/martj42/international-football-results-from-1872-to-2017)
 - **[Football & Basketball Results (Jingbifen)](https://github.com/marksixdata/football-basketball-results)** - Daily-updated CSV results for 50 football competitions and 4 basketball leagues, with English/Chinese team names and half-time scores. CC BY 4.0.
 
+- [NeonOdds Forecast vs results](https://github.com/neonodds-research/forecast-vs-results) - pre-match win/draw/loss probabilities next to final scores for 396 matches in 13 competitions, Nov-Dec 2026 (CSV, CC BY 4.0, [DOI](https://doi.org/10.5281/zenodo.24986504))
+
 ---
 
 <a name="catalogs"></a>
@@ -496,6 +498,7 @@ Below are official or well-known resources for some of the top football leagues 
 - [colours-of-football.com](https://www.colours-of-football.com/) -  Graphics of football kits, both the clubs and the national teams. No fantasy kits here, only the real kits.
 - [historicalkits.co.uk](http://www.historicalkits.co.uk/) -  Historical Football Kits
 - [GoalPulse](https://goalpulse.io/) - AI football match predictions with calibrated probabilities and a public pre-match backtest record (94 matches, per-match Brier/calibration buckets, 8-language llms.txt).
+- [NeonOdds](https://neonodds.com/track-record) - football forecasts in percent, saved before kickoff and checked against results on a public calibration page.
 
 ---
 
