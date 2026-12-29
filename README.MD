@@ -440,6 +440,8 @@ Meta-collections — curated guides and link hubs that point to many other footb
 - **worldclubratings**
     - <http://worldclubratings.com/>
 
+- **OddsFactory AI Research** — https://oddsfactoryai.com/research — Open football research: odds calibration (20,195 matches), xG luck, home advantage, corners, accumulator margin.
+
 ---
 
 ## ⚽ League-Specific Sites
