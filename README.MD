@@ -442,6 +442,10 @@ Meta-collections — curated guides and link hubs that point to many other footb
 
 ---
 
+- **Football Data Picks**
+
+  - https://footballdatapicks.com/en/ — Football data and odds analysis in six languages: model probabilities vs market odds, a corners probability calculator, and referee yellow-card tables for 12 leagues.
+
 ## ⚽ League-Specific Sites
 
 Below are official or well-known resources for some of the top football leagues around the world.
